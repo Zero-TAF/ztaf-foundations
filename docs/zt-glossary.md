@@ -22,6 +22,12 @@ The Zero-TAF concept glossary. Identifier scheme per ADR-ZTAF-0003: `ZT-0xx`, mi
 | ZT-016 | Behavioural verification | Continuous comparison of an agent's decision behaviour against mandate and baseline: drift, off-mandate rate, barrier responses, canaries. |
 | ZT-017 | Tough Grade | An assurance grade TG-0..TG-4 attached to a mandate or decision class, scored on the five risk axes (ADR-ZTAF-0005). |
 | ZT-018 | Escalation | The transfer of a decision to a human at a defined threshold, carrying an evidence bundle. |
+| ZT-019 | Vulnerability | A weakness in an agentic system, component, configuration, or interaction that can be exercised to compromise a security property. |
+| ZT-020 | Exploit path | A coherent sequence of preconditions, interactions, and component relationships through which a vulnerability can produce a security effect. |
+| ZT-021 | Agentic vulnerability assessment | An evidence-bearing assessment of a specific vulnerability or exploit path in an agentic system, preserving the external assessment method, source-native results, affected components, evidence sufficiency, mitigation state, and assessment currency. |
+| ZT-022 | Affected-component identity | A stable reference to the specific agent, model, tool, extension, service, infrastructure element, version, or configuration within the assessed exploit path. |
+| ZT-023 | Assessment currency | The supported period and conditions under which an assessment remains applicable to its identified components, source method, threat information, and mitigation state. |
+| ZT-024 | Residual vulnerability exposure | The vulnerability exposure that remains after applicable mitigations have been applied and their effectiveness has been verified. |
 
 ## Five risk axes (grade scoring, inherited from the AOP programme's ADR-0006)
 
