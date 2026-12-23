@@ -17,6 +17,7 @@ The definition of the Zero-Trust Agent Framework: the founding paper, the three 
 
 - `docs/founding-paper.md` — the founding paper: problem, claim, the three breaks, the nine components, claims discipline, realisation.
 - `docs/zt-glossary.md` — the `ZT-0xx` concept glossary; the single source of Zero-TAF concept identifiers.
+- `docs/vulnerability-assurance-boundary.md` — the boundary between external vulnerability severity assessment, Zero-TAF authority assurance, and operational assurance.
 - `docs/non-goals.md` — the explicit boundaries that protect the authority of the term.
 - `docs/misconception-ladder.md` — the near-neighbours Zero-TAF is mistaken for, each with its correction.
 
